@@ -1,0 +1,36 @@
+GameTracer Information: 1 : This message goes to both console and file!
+GameTracer Information: 1 : Human Warrior prepares to attack Elf on the shelf!
+GameTracer Information: 1 : Human Warrior swings their Sword
+GameTracer Information: 1 : Elf on the shelf received 10 damage! Remaining HP: 90
+GameTracer Information: 1 : Elf on the shelf dodges gracefully but still takes 10 damage!
+GameTracer Information: 1 : [Observer] Human Warrior hit Elf on the shelf for 10 damage.
+GameTracer Information: 1 : This message goes to both console and file!
+GameTracer Information: 1 : Human Warrior prepares to attack Elf on the shelf!
+GameTracer Information: 1 : Human Warrior swings their Sword
+GameTracer Information: 1 : Elf on the shelf received 10 damage! Remaining HP: 90
+GameTracer Information: 1 : Elf on the shelf dodges gracefully but still takes 10 damage!
+GameTracer Information: 1 : [Observer] Human Warrior hit Elf on the shelf for 10 damage.
+GameTracer Information: 1 : World created: World Size: 10x10, Difficulty: Beginner
+GameTracer Information: 1 : Human Warrior prepares to attack Elf on the shelf!
+GameTracer Information: 1 : Human Warrior swings their Sword
+GameTracer Information: 1 : Elf on the shelf received 10 damage! Remaining HP: 90
+GameTracer Information: 1 : Elf on the shelf dodges gracefully but still takes 10 damage!
+GameTracer Information: 1 : [Observer] Human Warrior hit Elf on the shelf for 10 damage.
+GameTracer Information: 1 : World created: World Size: 10x10, Difficulty: Beginner
+GameTracer Information: 1 : Human Warrior prepares to attack Elf on the shelf!
+GameTracer Information: 1 : Human Warrior swings their Sword
+GameTracer Information: 1 : Elf on the shelf received 10 damage! Remaining HP: 90
+GameTracer Information: 1 : Elf on the shelf dodges gracefully but still takes 10 damage!
+GameTracer Information: 1 : [Observer] Human Warrior hit Elf on the shelf for 10 damage.
+GameTracer Information: 1 : World created: World Size: 12x10, Difficulty: Beginner
+GameTracer Information: 1 : Human Warrior prepares to attack Elf on the shelf!
+GameTracer Information: 1 : Human Warrior swings their Sword
+GameTracer Information: 1 : Elf on the shelf received 10 damage! Remaining HP: 90
+GameTracer Information: 1 : Elf on the shelf dodges gracefully but still takes 10 damage!
+GameTracer Information: 1 : [Observer] Human Warrior hit Elf on the shelf for 10 damage.
+GameTracer Information: 1 : World created: World Size: 12x10, Difficulty: Expert
+GameTracer Information: 1 : Human Warrior prepares to attack Elf on the shelf!
+GameTracer Information: 1 : Human Warrior swings their Sword
+GameTracer Information: 1 : Elf on the shelf received 10 damage! Remaining HP: 90
+GameTracer Information: 1 : Elf on the shelf dodges gracefully but still takes 10 damage!
+GameTracer Information: 1 : [Observer] Human Warrior hit Elf on the shelf for 10 damage.
